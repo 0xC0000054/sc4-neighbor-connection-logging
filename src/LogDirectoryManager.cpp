@@ -1,4 +1,3 @@
-#include "LogDirectoryManager.h"
 /*
  * This file is part of sc4-neighbor-connection-logging, a DLL Plugin for SimCity 4
  * that adds a cheat code that logs various information about neighbor connections.
@@ -20,6 +19,7 @@
  * If not, see <http://www.gnu.org/licenses/>.
  */
 
+#include "LogDirectoryManager.h"
 #include "cISC4App.h"
 #include "GZServPtrs.h"
 #include "StringConversion.h"
